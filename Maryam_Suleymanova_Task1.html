@@ -1,0 +1,180 @@
+<html>
+<head>
+    <title>University Directory</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #dfe6e9;
+            color: #2d3436;
+        }
+
+        .container {
+            width: 85%;
+            margin: 40px auto;
+            padding: 25px;
+            background: #ffffff;
+            border: 4px solid #2d3436;
+            border-radius: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #0984e3;
+        }
+
+        .content {
+            display: flex;
+            gap: 25px;
+        }
+
+        .university-list {
+            width: 180px;
+            background: #74b9ff;
+            border: 3px solid #0984e3;
+            border-radius: 15px;
+            padding: 18px;
+        }
+
+        .university-list a {
+            display: block;
+            text-decoration: none;
+            color: white;
+            background: #0984e3;
+            margin: 12px 0;
+            padding: 10px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .university-list a:hover {
+            background: #0652dd;
+        }
+
+        table {
+            width: 850px;
+            border-collapse: separate;
+            border-spacing: 0;
+            background: #f5f6fa;
+            border: 3px solid #0984e3;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        th {
+            background: #0984e3;
+            color: white;
+            padding: 18px;
+            border: 1px solid #0652dd;
+        }
+
+        td {
+            padding: 15px;
+            border: 1px solid #b2bec3;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background: #dfefff;
+        }
+
+        td img {
+            width: 120px;
+            height: 80px;
+            object-fit: cover;
+            border: 2px solid #0984e3;
+            border-radius: 8px;
+        }
+
+        .submit {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        button {
+            padding: 13px 45px;
+            background: #00b894;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #019875;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>University Directory</h1>
+
+        <div class="content">
+
+            <div class="university-list">
+
+                <h2>Universities</h2>
+
+                <a href="https://www.ada.edu.az/" target="_blank">ADA</a>
+
+                <a href="https://www.bsu.edu.az/" target="_blank">BSU</a>
+
+                <a href="https://unec.edu.az/" target="_blank">UNEC</a>
+
+            </div>
+
+            <div>
+                <table>
+
+                    <tr>
+                        <th>University</th>
+                        <th>Students</th>
+                        <th>City</th>
+                        <th>Campus</th>
+                    </tr>
+
+                    <tr>
+                        <td>ADA University</td>
+                        <td>5000+</td>
+                        <td>Baku</td>
+                        <td>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/ADA_University.jpg/640px-ADA_University.jpg">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Baku State University</td>
+                        <td>20000+</td>
+                        <td>Baku</td>
+                        <td>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Baku_State_University.jpg/640px-Baku_State_University.jpg">
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Azerbaijan State University of Economics</td>
+                        <td>15000+</td>
+                        <td>Baku</td>
+                        <td>
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/UNEC_building.jpg/640px-UNEC_building.jpg">
+                        </td>
+                    </tr>
+
+                </table>
+            </div>
+
+        </div>
+
+        <div class="submit">
+            <button>CONFIRM</button>
+        </div>
+
+    </div>
+
+</body>
+</html>
